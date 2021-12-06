@@ -1,5 +1,7 @@
 Welcome to the ReCollect wiki!
 
+Daily Standup: Tuesday and Thursday 11am
+
 Dec 13 - 17
 - Refactor Code
 - [ ] Code standards
