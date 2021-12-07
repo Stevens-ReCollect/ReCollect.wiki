@@ -15,6 +15,7 @@ Dec 27 - 31
 - User Stories
 - [ ] View memory from Firebase Storage
 - [ ] Finish authentication
+- [ ] Add Progress Report
 - [ ] Deployment
 
 GOAL: Jan 3rd Beta Deployment
